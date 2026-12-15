@@ -87,9 +87,9 @@ npm ci
 Optional fixture comparison with the separate Alteryx toolkit:
 
 ```bash
-cd /Users/viggomeesters/Dev/alteryx-flow-agent-toolkit
-python tools/validate_yxmd.py /Users/viggomeesters/Dev/obsidian-alteryx-viewer/test-fixtures/mini-workflow.yxmd
-python tools/yxmd_to_spec.py /Users/viggomeesters/Dev/obsidian-alteryx-viewer/test-fixtures/mini-workflow.yxmd --out /tmp/alteryx-viewer-mini-spec.md
+cd path/to/alteryx-flow-agent-toolkit
+python tools/validate_yxmd.py path/to/obsidian-alteryx-viewer/test-fixtures/mini-workflow.yxmd
+python tools/yxmd_to_spec.py path/to/obsidian-alteryx-viewer/test-fixtures/mini-workflow.yxmd --out /tmp/alteryx-viewer-mini-spec.md
 ```
 
 ## Release process
