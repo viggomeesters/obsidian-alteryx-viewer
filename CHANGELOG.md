@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- The source view, tool ids and the workflow entry in a package take their colours from the theme (Obsidian's `--code-*` variables and the accent colour) instead of fixed colours, so they follow the theme and light/dark.
+
 ## 0.1.2 - 2026-11-16
 
 - Adapt compact layouts to viewer pane width while retaining the existing viewport fallback.
