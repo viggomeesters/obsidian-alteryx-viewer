@@ -4,9 +4,7 @@
 
 ## Checks
 
-- [ ] `npm run build`
-- [ ] `npx tsc --noEmit`
-- [ ] `npm test`
+- [ ] `./scripts/check.sh`
 - [ ] Tested `.yxmd` workflow summary/tools/connections/source
 - [ ] Tested `.yxzp` package listing
 - [ ] Tested malformed workflow XML source fallback

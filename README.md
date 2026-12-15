@@ -78,11 +78,11 @@ Malformed workflow XML automatically shows parse warnings and keeps source inspe
 ## Development
 
 ```bash
-npm install
-npm run build
-npx tsc --noEmit
-npm test
+npm ci
+./scripts/check.sh
 ```
+
+`./scripts/check.sh` is the single local check (build, tests, lint, type check); see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Optional fixture comparison with the separate Alteryx toolkit:
 
@@ -97,7 +97,7 @@ python tools/yxmd_to_spec.py /Users/viggomeesters/Dev/obsidian-alteryx-viewer/te
 Community plugin files are installed from GitHub releases. For each release:
 
 1. Update `manifest.json`, `package.json`, and `versions.json`.
-2. Run `npm install`, `npm run build`, `npx tsc --noEmit`, and `npm test`.
+2. Run `./scripts/check.sh`.
 3. Create a GitHub release whose tag exactly matches `manifest.json.version`.
 4. Attach `main.js`, `manifest.json`, and `styles.css` as release assets.
 
