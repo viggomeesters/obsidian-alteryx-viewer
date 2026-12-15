@@ -4,11 +4,13 @@
   --alteryx-viewer-border: var(--background-modifier-border);
   --alteryx-viewer-muted: var(--text-muted);
   --alteryx-viewer-code: var(--font-monospace);
-  --alteryx-viewer-accent: #0f766e;
-  --alteryx-viewer-tag: #2563eb;
-  --alteryx-viewer-attr: #b45309;
-  --alteryx-viewer-string: #15803d;
-  --alteryx-viewer-comment: #64748b;
+  --alteryx-viewer-accent: var(--text-accent);
+  /* Syntax colours come from the theme, like code blocks. */
+  --alteryx-viewer-tag: var(--code-tag);
+  --alteryx-viewer-attr: var(--code-property);
+  --alteryx-viewer-string: var(--code-string);
+  --alteryx-viewer-comment: var(--code-comment);
+  --alteryx-viewer-punctuation: var(--code-punctuation);
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -334,10 +336,15 @@
   color: var(--alteryx-viewer-string);
 }
 
-.alteryx-viewer__tok-comment,
+.alteryx-viewer__tok-comment {
+  color: var(--alteryx-viewer-comment);
+}
+
+/* CDATA holds content worth reading (queries, code), so it uses the muted
+   colour rather than the fainter comment colour. */
 .alteryx-viewer__tok-cdata,
 .alteryx-viewer__tok-punctuation {
-  color: var(--alteryx-viewer-comment);
+  color: var(--alteryx-viewer-punctuation);
 }
 
 .alteryx-viewer__message {
