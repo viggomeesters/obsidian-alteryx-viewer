@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.3] - 2026-12-15
 
 - The source view, tool ids and the workflow entry in a package take their colours from the theme (Obsidian's `--code-*` variables and the accent colour) instead of fixed colours, so they follow the theme and light/dark.
 
